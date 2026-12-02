@@ -1,0 +1,77 @@
+:root {
+  color: #17282c;
+  background: #fff;
+  font: 16px/1.6 "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1.25rem; }
+body { margin: 0; }
+a { color: #0d5e59; text-underline-offset: .2em; }
+:focus-visible { outline: 2px solid #147c76; outline-offset: 3px; }
+
+.page-header {
+  background: #eaf3f1;
+  border-bottom: 1px solid #c8dbd7;
+}
+
+.header-content, .layout {
+  max-width: 73rem;
+  margin: auto;
+  padding-inline: clamp(1.125rem, 5vw, 3.5rem);
+}
+
+.header-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 2rem;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 1.3rem;
+}
+
+h1, h2, h3, h4 { line-height: 1.25; }
+h1 { margin: 0; font-size: clamp(1.5rem, 3vw, 2.25rem); }
+h2 { margin: 0 0 .6rem; font-size: clamp(1.55rem, 3vw, 2rem); }
+h3 { margin: 1.6rem 0 .6rem; font-size: 1.2rem; }
+h4 { margin: 0; font-size: 1rem; }
+p { margin: .5rem 0 1rem; }
+.intro { font-size: 1.12rem; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 13.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 2.5rem;
+  padding-block: 2.25rem 4rem;
+}
+
+nav {
+  position: sticky;
+  top: 1.25rem;
+  display: grid;
+  gap: .6rem;
+  border-inline-start: 2px solid #c8dbd7;
+  padding-inline-start: 1rem;
+}
+
+section + section { margin-top: 2.75rem; padding-top: 2rem; border-top: 1px solid #d9e3e1; }
+figure { margin: 0 0 1.25rem; }
+img { display: block; max-width: 100%; height: auto; }
+figcaption { margin-top: .5rem; font-size: .9rem; color: #4b6265; }
+dt { font-weight: 650; }
+dd { margin: 0 0 .7rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid #d9e3e1; vertical-align: top; }
+th { background: #eaf3f1; }
+code, kbd { background: #edf2f1; padding: .08em .25em; border-radius: .15rem; }
+code { overflow-wrap: anywhere; }
+kbd { white-space: nowrap; }
+
+article { padding: .85rem 0; border-bottom: 1px solid #d9e3e1; }
+article p { margin: .35rem 0 0; }
+
+@media (max-width: 48rem) {
+  .layout { grid-template-columns: minmax(0, 1fr); padding-top: 1.35rem; gap: 1.6rem; }
+  nav { position: static; }
+}
