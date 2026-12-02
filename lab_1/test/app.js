@@ -2,7 +2,7 @@ const SHOW_TIME = { arabic: 3000, picto: 5000 };
 const FIXATION_TIME = 800;
 const ANSWER_TIME = 20000;
 const PAUSE_TIME = 5000;
-const ROUNDS_PER_GROUP = 5;
+const ROUNDS_PER_GROUP = 1;
 
 let plan = [];
 let finishedRounds = [];
