@@ -9,7 +9,7 @@ from tkinter import filedialog, messagebox, ttk
 
 import files_core as core
 
-TITLE = 'Управление каталогами'
+TITLE = 'Управление каталогами и файлами (удаление)'
 ICON_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'icons')
 HELP_PATH = Path(__file__).resolve().with_name('help.html')
 PARENT_NAME = '..'
